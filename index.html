@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Clone Site</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at top, #1a1a1a, #000);
+      overflow: hidden;
+      color: white;
+    }
+
+    /* background animation */
+    .glow {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: rgba(255, 0, 120, 0.3);
+      filter: blur(120px);
+      border-radius: 50%;
+      animation: move 6s infinite alternate;
+    }
+
+    @keyframes move {
+      from { transform: translate(-100px, -100px); }
+      to { transform: translate(100px, 100px); }
+    }
+
+    .container {
+      text-align: center;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 60px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      opacity: 0.7;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      border: 1px solid white;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      transition: 0.3s;
+      margin: 5px;
+    }
+
+    .btn:hover {
+      background: white;
+      color: black;
+      transform: scale(1.05);
+    }
+
+    .links {
+      margin-top: 20px;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="glow"></div>
+
+  <div class="container">
+    <h1>RABBIT STYLE</h1>
+    <p>Simple • Clean • Modern Landing Page</p>
+
+    <div class="links">
+      <a class="btn" href="#">About</a>
+      <a class="btn" href="#">Projects</a>
+      <a class="btn" href="#">Contact</a>
+    </div>
+  </div>
+
+</body>
+</html>
