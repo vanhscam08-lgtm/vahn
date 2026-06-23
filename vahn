@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>247 Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📲 TẢI ỨNG DỤNG 247 Store</h1>
+  <input type="text" placeholder="Tìm kiếm..." id="search">
+</header>
+
+<div class="tabs">
+  <button class="active">Tất cả</button>
+  <button>Android</button>
+  <button>iOS</button>
+  <button>Windows</button>
+</div>
+
+<div class="container" id="appList"></div>
+
+<footer>
+  <p>Hotline: 0384039798</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
